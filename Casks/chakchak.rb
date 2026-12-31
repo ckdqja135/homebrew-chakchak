@@ -1,9 +1,9 @@
 cask "chakchak" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.19"
-  sha256 arm:   "552820e922d76f082e027239693ce12da1d78d3f5aa35f90f11bda9086f59c43",
-         intel: "66f6161351d41aa86b3fcf2ec09945c786217a363cd8a5e20284c28c1e49beb4"
+  version "1.0.20"
+  sha256 arm:   "96d6900ad693ca75346a74a06764de969f9d7050c4c0006ac857083e715ca75e",
+         intel: "bd99954eac2ed0a83280d719b239f72d8e594c5957f22c273ecb007eb67340bc"
 
   url "https://github.com/ckdqja135/homebrew-chakchak/releases/download/v#{version}/Chakchak-mac-#{arch}.dmg"
   name "Chakchak"
